@@ -3,7 +3,7 @@
  "package": "clu",
  "version": "1.0.0",
  "title": "مكتبة clu للغة APL",
- "description": "مكتبة clu للغة APL. كلمات عربية للغة APL تلف حزمة clu.",
+ "description": "أدوات حلقات تدريب في JAX بأسماء عربية: تجمع غير متزامن وإغلاقه ومعالجة أخطائه.",
  "entry": "clu_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
